@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="forms2.css">
+</head>
+<body>
+  <div class="form-box">
+    <h1 id="h1">Registration Form</h1>
+    <form action="login.html">
+      <div class="div-con">
+      <label for="user">UserName</label>
+      <input type="text" name="user" id="user" required>
+      </div>
+      <div class="div-con">
+      <label for="email">Email</label>
+      <input type="email" name="email" id="email" placeholder="Email Id">
+      </div>
+      <div class="div-con">
+      <label for="tel">Phone No</label>
+      <input type="tel" name="tel" id="tel" pattern="[6-9]{1}[0-9]{9}">
+      </div>
+      <div class="div-con">
+      <label for="pass">Password</label>
+      <input type="password" name="pass" id="pass" required>
+      </div>
+      <div class="div-con">
+      <label for="dob">Date-of-Birth</label>
+      <input type="date" value="1990-02-12" max="2026-12-31">
+      </div>
+      <div class="div-con2">
+      <label for="loc">Location</label>
+      <select name="loc" id="loc">
+        <option value="chn">Chennai</option>
+        <option value="mad">Madurai</option>
+        <option value="thn">Theni</option>
+        <option value="vel">Vellor</option>
+        <option value="sl">Salem</option>
+        <option value="com">Comibatore</option>
+        <option value="tru">Thirunalveli</option>
+      </select>
+      </div>
+      <div class="div-con2">
+      <label for ="course">Course</label>
+      <select name="course" id="course">
+        <optgroup label="Programming course">
+          <option value="py">Python Fullstack</option>
+          <option value="ja">Java Fullstack</option>
+          <option value="ds">Data Science</option>
+          <option value="py">Data Analyst</option>
+          <option value="net">Dot-Net Fullstack</option>
+          <option value="mearn">Mearn Fullstack</option>
+        </optgroup>
+        <optgroup label="Non-Programming course">
+          <option value="dm">Digtal Marketing</option>
+          <option value="dev">Devops</option>
+          <option value="ui">Ui&Ux</option>
+          <option value="ccna">Networking</option>
+          <option value="cadd">Cadd</option>
+        </optgroup>
+      </select>
+      </div>
+      <div class="div-con1">
+      <fieldset name="skills">
+        <legend>Skills</legend>
+        <input type="checkbox" name="html" id="choice">
+        <label for="html">Html</label>
+        <input type="checkbox" name="css" id="css">
+        <label for="css">Css</label>
+        <input type="checkbox" name="js" id="js">
+        <label for="js">JavaScript</label>
+        <input type="checkbox" name="py" id="py">
+        <label for="py">Python</label>
+        <input type="checkbox" name="ja" id="ja">
+        <label for="ja">Java</label>
+        <input type="checkbox" name="dot" id="dot">
+        <label for="dot">Dot-Net</label>
+      </fieldset>
+      </div>
+      <div class="div-con">
+      <label for="point">Communtion Level</label>
+      <input type="range" name="point" id="point" min="1" max="10" oninput="output.value=point.value">
+      <output id="output">5</output>
+      </div>
+      <div class="div-con">
+      <label for="proof">Upload your Resume</label>
+      <input type="file" accept=".pdf,.docx">
+      </div>
+      <div class="div-con">
+      <label>Question</label>
+      <textarea name="question" placeholder="Any Questions?"></textarea>
+      </div>
+      <div class="div-con-button">
+      <input type="submit" name="submit" value="Sign Up">
+      <input type="reset" name="reset">
+      </div>
+    </form>
+  </div>
+</body>
+</html>

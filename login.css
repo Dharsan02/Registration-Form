@@ -1,0 +1,47 @@
+body{
+    background: linear-gradient(90deg, #357576, #478c92, #64a6b0);
+    background-size: cover;
+}
+img{
+  width: 100px;
+  height: 100px;
+}
+.img{
+  width: 100px;
+}
+.login-box{
+  margin-top: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+form{
+  height: 120px;
+  width: 250px;
+  padding: 40px;
+  background:transparent;
+}
+.con input{
+  border: none;
+  border-bottom: 2px solid #333;
+  outline: none;
+  background: transparent;
+  padding: 8px 0;
+  width: 100%;
+  color: #000;
+  margin-bottom: 30px;
+}
+.button input{
+  margin-top: 20px;
+  margin-left: 10px;
+  width: 250px;
+  height: 35px;
+  text-align: center;
+  background-color: #13184e;
+  color: white;
+  letter-spacing: 3px;
+  font-family: 'Courier New', Courier, monospace;
+  border: none;
+  box-shadow: 3px 3px 3px #13184e;
+}
+

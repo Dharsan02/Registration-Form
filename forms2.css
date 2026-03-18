@@ -1,0 +1,62 @@
+body{
+  background-image: url(img.jpg);
+  background-size:cover ;
+}
+#h1{
+  text-align: center;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 30px;
+}
+form{
+  margin: 50px auto;
+  padding: 40px 40px;
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-family: cursive;
+  color: white;
+  font-size: 18px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+.div-con{
+  display: flex;
+  align-items: center;
+  justify-content:space-between;
+}
+.div-con input{
+  background-color:rgba(255, 255, 255, 0.2) ;
+  width: 400px;
+  height: 20px;
+  border-radius: 20px;
+  border-color: white;
+  border-style: solid;
+}
+.div-con-button{
+  display: flex;
+  align-items: center;
+  justify-content:space-between;
+}
+.div-con-button input{
+  background-color:rgba(255, 255, 255, 0.2) ;
+  width: 400px;
+  height: 50px;
+  border-radius: 20px;
+  border-color: white;
+  border-style: solid;
+}
+.div-con2 select{
+  font-size: 15px;
+  margin-left: 60px;
+  background-color:rgba(255, 255, 255, 0.2) ;
+  width: 200px;
+  height: 20px;
+  border-radius: 20px;
+  border-color: white;
+  border-style: solid;
+}
